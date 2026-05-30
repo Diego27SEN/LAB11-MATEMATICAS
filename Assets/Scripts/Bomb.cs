@@ -21,13 +21,7 @@ public class Bomb : MonoBehaviour
 
             if (rb != null)
             {
-                rb.AddExplosionForce(
-                    explosionForce,
-                    transform.position,
-                    radius,
-                    1f,
-                    ForceMode.Impulse
-                );
+                rb.AddExplosionForce(explosionForce, transform.position,radius, 1f,ForceMode.Impulse);
             }
             if (explosionPrefab != null)
             {
@@ -37,7 +31,6 @@ public class Bomb : MonoBehaviour
             Destroy(gameObject);
         }
 
-        Destroy(gameObject);
     }
 
     private void OnDrawGizmosSelected()
